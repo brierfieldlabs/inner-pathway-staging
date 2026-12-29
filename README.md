@@ -1,5 +1,5 @@
 # Generated Inner Pathway preview
 
 Do not edit. Source: brierfieldlabs/inner-pathway-website staging branch.
-Source commit: 5baa8dfa6fde28179a402057462abe6ad71f5982
+Source commit: 767343b3b812b372325d0e4cae6496ee7772b3ad
 Never publish this repository to the live domain.
